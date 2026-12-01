@@ -26,11 +26,11 @@ class EnderecosSeeder extends Seeder
         foreach ($userIds as $userId) {
             $rows[] = [
                 'cep'         => $faker->numerify('########'),
-                'logradouro'  => $faker->streetName,
+                'logradouro'  => $faker->streetName(),
                 'numero'      => (string) $faker->numberBetween(1, 2000),
                 'bairro'      => $faker->randomElement($bairros),
-                'cidade'      => $faker->city,
-                'uf'          => $faker->stateAbbr,
+                'cidade'      => $faker->city(),
+                'uf'          => $faker->stateAbbr(),
                 'complemento' => $faker->boolean(30) ? 'Apto ' . $faker->numberBetween(101, 804) : null,
                 'users_id'    => $userId,
                 'created_at'  => $now,

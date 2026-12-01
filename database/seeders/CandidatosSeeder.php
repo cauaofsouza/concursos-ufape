@@ -28,7 +28,7 @@ class CandidatosSeeder extends Seeder
             $rows[] = [
                 'cpf'                        => $faker->cpf(false),
                 'documento_de_identificacao' => $faker->numerify('#######'),
-                'orgao_emissor'              => $estrangeiro ? 'DPF' : 'SSP/' . $faker->stateAbbr,
+                'orgao_emissor'              => $estrangeiro ? 'DPF' : 'SSP/' . $faker->stateAbbr(),
                 'pais_origem'                => $estrangeiro ? $faker->randomElement(['Argentina', 'Portugal', 'Colômbia']) : 'Brasil',
                 'data_de_nascimento'         => $faker->dateTimeBetween('-45 years', '-18 years')->format('Y-m-d'),
                 'nome_do_pai'                => $faker->name('male'),

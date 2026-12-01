@@ -49,7 +49,7 @@ class UsersSeeder extends Seeder
         ];
 
         for ($i = 1; $i <= 20; $i++) {
-            $rows[] = $make($faker->firstName, $faker->lastName, "candidato{$i}@teste.com", 'candidato');
+            $rows[] = $make($faker->firstName(), $faker->lastName(), "candidato{$i}@teste.com", 'candidato');
         }
 
         // Usuário com soft delete

@@ -14,9 +14,9 @@ class AlterRestraintsOnArquivosTable extends Migration
     public function up()
     {
         Schema::table('arquivos', function (Blueprint $table) {
-            $table->string('formacao_academica')->unsigned()->nullable()->change();
-            $table->string('dados_pessoais')->unsigned()->nullable()->change();
-            $table->string('curriculum_vitae_lattes')->unsigned()->nullable()->change();
+            $table->string('formacao_academica')->nullable()->change();
+            $table->string('dados_pessoais')->nullable()->change();
+            $table->string('curriculum_vitae_lattes')->nullable()->change();
         });
     }
 
@@ -28,9 +28,9 @@ class AlterRestraintsOnArquivosTable extends Migration
     public function down()
     {
         Schema::table('arquivos', function (Blueprint $table) {
-            $table->string('formacao_academica')->unsigned()->nullable(false)->change();
-            $table->string('dados_pessoais')->unsigned()->nullable(false)->change();
-            $table->string('curriculum_vitae_lattes')->unsigned()->nullable(false)->change();
+            $table->string('formacao_academica')->nullable(false)->change();
+            $table->string('dados_pessoais')->nullable(false)->change();
+            $table->string('curriculum_vitae_lattes')->nullable(false)->change();
         });
     }
 }
