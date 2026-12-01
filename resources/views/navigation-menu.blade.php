@@ -6,22 +6,22 @@
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center">
                     {{-- <a href="{{ route('dashboard') }}">
-                        <x-jet-application-mark class="block h-9 w-auto" />
+                        <x-application-mark class="block h-9 w-auto" />
                     </a> --}}
                 </div>
 
                 <!-- Navigation Links -->
                 <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
-                    {{-- <x-jet-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
+                    {{-- <x-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
-                    </x-jet-nav-link> --}}
-                    <x-jet-nav-link href="{{ route('concurso.index') }}" :active="request()->routeIs('concurso.*')">
+                    </x-nav-link> --}}
+                    <x-nav-link href="{{ route('concurso.index') }}" :active="request()->routeIs('concurso.*')">
                         {{ __('Concursos') }}
-                    </x-jet-nav-link>
+                    </x-nav-link>
                     @if(Auth::user()->role == "admin")
-                        <x-jet-nav-link href="{{ route('show.users') }}" :active="request()->routeIs('show.users')">
+                        <x-nav-link href="{{ route('show.users') }}" :active="request()->routeIs('show.users')">
                             {{ __('Usuários') }}
-                        </x-jet-nav-link>
+                        </x-nav-link>
                     @endif
                 </div>
 
@@ -31,7 +31,7 @@
             <div class="hidden sm:flex sm:items-center sm:ml-6">
                 <!-- Settings Dropdown -->
                 <div class="ml-3 relative">
-                    <x-jet-dropdown align="right" width="48">
+                    <x-dropdown align="right" width="48">
                         <x-slot name="trigger">
                             <span class="inline-flex rounded-md">
                                 <button type="button" class="inline-flex items-center px-3 py-2 border border-transparent text-sm leading-4 font-medium rounded-md text-gray-500 bg-white hover:text-gray-700 focus:outline-none transition">
@@ -46,9 +46,9 @@
                                 {{ __('Manage Account') }}
                             </div>
 
-                            <x-jet-dropdown-link href="{{ route('profile.show') }}">
+                            <x-dropdown-link href="{{ route('profile.show') }}">
                                 {{ __('Profile') }}
-                            </x-jet-dropdown-link>
+                            </x-dropdown-link>
 
                             <div class="border-t border-gray-100"></div>
 
@@ -56,14 +56,14 @@
                             <form method="POST" action="{{ route('logout') }}">
                                 @csrf
 
-                                <x-jet-dropdown-link href="{{ route('logout') }}"
+                                <x-dropdown-link href="{{ route('logout') }}"
                                          onclick="event.preventDefault();
                                                 this.closest('form').submit();">
                                     {{ __('Log Out') }}
-                                </x-jet-dropdown-link>
+                                </x-dropdown-link>
                             </form>
                         </x-slot>
-                    </x-jet-dropdown>
+                    </x-dropdown>
                 </div>
             </div>
 
@@ -82,16 +82,16 @@
     <!-- Responsive Navigation Menu -->
     <div :class="{'block': open, 'hidden': ! open}" class="hidden sm:hidden">
         <div class="pt-2 pb-3 space-y-1">
-            {{-- <x-jet-responsive-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
+            {{-- <x-responsive-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
                 {{ __('Dashboard') }}
-            </x-jet-responsive-nav-link> --}}
-            <x-jet-responsive-nav-link href="{{ route('concurso.index') }}" :active="request()->routeIs('concurso.*')">
+            </x-responsive-nav-link> --}}
+            <x-responsive-nav-link href="{{ route('concurso.index') }}" :active="request()->routeIs('concurso.*')">
                 {{ __('Concursos') }}
-            </x-jet-responsive-nav-link>
+            </x-responsive-nav-link>
             @if(Auth::user()->tipo_usuario == "admin")
-                <x-jet-nav-link href="{{ route('show.usuarios') }}" :active="request()->routeIs('show.usuarios')">
+                <x-nav-link href="{{ route('show.usuarios') }}" :active="request()->routeIs('show.usuarios')">
                     {{ __('Usuários') }}
-                </x-jet-nav-link>
+                </x-nav-link>
             @endif
         </div>
 
@@ -106,19 +106,19 @@
 
             <div class="mt-3 space-y-1">
                 <!-- Account Management -->
-                <x-jet-responsive-nav-link href="{{ route('profile.show') }}" :active="request()->routeIs('profile.show')">
+                <x-responsive-nav-link href="{{ route('profile.show') }}" :active="request()->routeIs('profile.show')">
                     {{ __('Profile') }}
-                </x-jet-responsive-nav-link>
+                </x-responsive-nav-link>
 
                 <!-- Authentication -->
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
 
-                    <x-jet-responsive-nav-link href="{{ route('logout') }}"
+                    <x-responsive-nav-link href="{{ route('logout') }}"
                                    onclick="event.preventDefault();
                                     this.closest('form').submit();">
                         {{ __('Log Out') }}
-                    </x-jet-responsive-nav-link>
+                    </x-responsive-nav-link>
                 </form>
             </div>
         </div>
