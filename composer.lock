@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cd46fd40aee3f14bbbbd2fcec7fac8d6",
+    "content-hash": "0b0ca688bc10d2e36f66cc273536b91d",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -811,16 +811,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.0",
+            "version": "7.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
                 "shasum": ""
             },
             "require": {
@@ -919,7 +919,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
             },
             "funding": [
                 {
@@ -935,8 +935,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:49:11+00:00",
-            "published-time": "2026-11-22T16:50:19+00:00"
+            "time": "2026-12-01T23:28:22+00:00",
+            "published-time": "2026-12-01T23:29:35+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1903,16 +1903,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.10",
+            "version": "2.10.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0"
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3e956235b26ea34ea721a302e27eae9a32cb9ef0",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
                 "shasum": ""
             },
             "require": {
@@ -2006,8 +2006,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T14:08:53+00:00",
-            "published-time": "2026-11-26T14:12:37+00:00"
+            "time": "2026-12-01T12:13:14+00:00",
+            "published-time": "2026-12-01T12:13:25+00:00"
         },
         {
             "name": "league/config",
@@ -2470,16 +2470,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v3.8.12",
+            "version": "v3.8.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "4193052b05938d40445270138a09e70a855ef6c4"
+                "reference": "6071a1132d186800e8d2a1589e938c3278628755"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/4193052b05938d40445270138a09e70a855ef6c4",
-                "reference": "4193052b05938d40445270138a09e70a855ef6c4",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/6071a1132d186800e8d2a1589e938c3278628755",
+                "reference": "6071a1132d186800e8d2a1589e938c3278628755",
                 "shasum": ""
             },
             "require": {
@@ -2534,7 +2534,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v3.8.12"
+                "source": "https://github.com/livewire/livewire/tree/v3.8.13"
             },
             "funding": [
                 {
@@ -2542,8 +2542,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-21T00:39:22+00:00",
-            "published-time": "2026-11-21T01:10:26+00:00"
+            "time": "2026-12-01T16:03:10+00:00",
+            "published-time": "2026-12-02T16:37:11+00:00"
         },
         {
             "name": "mobiledetect/mobiledetectlib",
@@ -2718,16 +2718,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -2746,13 +2746,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -2820,8 +2820,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00",
-            "published-time": "2026-10-25T14:41:05+00:00"
+            "time": "2026-12-02T10:25:43+00:00",
+            "published-time": "2026-12-02T10:36:48+00:00"
         },
         {
             "name": "nette/schema",
@@ -3461,16 +3461,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.5.1",
+            "version": "2.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/1bc0488cf416c438c4b2194bebf57840f16c1eb6",
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6",
                 "shasum": ""
             },
             "require": {
@@ -3502,10 +3502,10 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.5.1"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.1"
             },
-            "time": "2026-11-28T13:46:42+00:00",
-            "published-time": "2026-11-28T13:47:37+00:00"
+            "time": "2026-12-03T16:54:54+00:00",
+            "published-time": "2026-12-03T17:01:37+00:00"
         },
         {
             "name": "pragmarx/google2fa",
@@ -7816,16 +7816,16 @@
         },
         {
             "name": "web-auth/webauthn-lib",
-            "version": "5.3.17",
+            "version": "5.3.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/web-auth/webauthn-lib.git",
-                "reference": "7f38dbcf07cd22ec104fa6eb720df22eb4196b47"
+                "reference": "5fb645912480c0bb4d33b4c3fe5895dc97f83237"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/web-auth/webauthn-lib/zipball/7f38dbcf07cd22ec104fa6eb720df22eb4196b47",
-                "reference": "7f38dbcf07cd22ec104fa6eb720df22eb4196b47",
+                "url": "https://api.github.com/repos/web-auth/webauthn-lib/zipball/5fb645912480c0bb4d33b4c3fe5895dc97f83237",
+                "reference": "5fb645912480c0bb4d33b4c3fe5895dc97f83237",
                 "shasum": ""
             },
             "require": {
@@ -7886,7 +7886,7 @@
                 "webauthn"
             ],
             "support": {
-                "source": "https://github.com/web-auth/webauthn-lib/tree/5.3.17"
+                "source": "https://github.com/web-auth/webauthn-lib/tree/5.3.18"
             },
             "funding": [
                 {
@@ -7898,8 +7898,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-23T18:46:47+00:00",
-            "published-time": "2026-11-24T07:58:53+00:00"
+            "time": "2026-12-04T09:04:46+00:00",
+            "published-time": "2026-12-04T10:22:48+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -8036,16 +8036,16 @@
         },
         {
             "name": "filp/whoops",
-            "version": "2.19.3",
+            "version": "2.19.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filp/whoops.git",
-                "reference": "d5480d53f10069dc4620a39f87e38e8945d47322"
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filp/whoops/zipball/d5480d53f10069dc4620a39f87e38e8945d47322",
-                "reference": "d5480d53f10069dc4620a39f87e38e8945d47322",
+                "url": "https://api.github.com/repos/filp/whoops/zipball/288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
                 "shasum": ""
             },
             "require": {
@@ -8095,7 +8095,7 @@
             ],
             "support": {
                 "issues": "https://github.com/filp/whoops/issues",
-                "source": "https://github.com/filp/whoops/tree/2.19.3"
+                "source": "https://github.com/filp/whoops/tree/2.19.4"
             },
             "funding": [
                 {
@@ -8103,8 +8103,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-09T23:30:17+00:00",
-            "published-time": "2026-11-09T23:32:45+00:00"
+            "time": "2026-12-04T01:02:35+00:00",
+            "published-time": "2026-12-04T01:15:19+00:00"
         },
         {
             "name": "hamcrest/hamcrest-php",
@@ -10673,7 +10673,7 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.2"
+        "php": "^8.3"
     },
     "platform-dev": {},
     "plugin-api-version": "2.11.0"
